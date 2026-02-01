@@ -1,0 +1,28 @@
+{
+  "name": "async-job-processing-system",
+  "version": "1.0.0",
+  "description": "Asynchronous Job Processing System using Redis and Worker Queues",
+  "main": "src/app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/app.js",
+    "start:worker": "node src/worker.js"
+  },
+  "keywords": [
+    "async",
+    "jobs",
+    "redis",
+    "bullmq",
+    "worker-queue"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bullmq": "^5.67.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "ioredis": "^5.9.2",
+    "nodemailer": "^7.0.13",
+    "pg": "^8.18.0"
+  }
+}
